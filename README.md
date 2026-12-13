@@ -4,7 +4,7 @@
 <img src="./assets/hero_banner_final.png" alt="Daniel Molina — Economista, Analista de Datos y AI Engineer. Construyo productos de datos e IA que convierten información en decisiones." width="100%" />
 
 <p>
-  <a href="https://dmetrics1.github.io/personal-landing/">
+  <a href="https://personal-landing-production-0bdd019f.up.railway.app/">
     <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge" alt="Portfolio" />
   </a>
   &nbsp;
