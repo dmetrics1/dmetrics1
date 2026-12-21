@@ -107,6 +107,14 @@
 <table width="100%" border="0" cellpadding="0" cellspacing="0">
   <tr>
     <td width="38%" valign="top">
+      <a href="https://github.com/dmetrics1/informalidad-colombia"><b><font color="#2563EB">informalidad-colombia</font></b></a>
+    </td>
+    <td valign="top">
+      <sub>Tablero interactivo de la informalidad laboral en Colombia, 2022 a 2026, con microdatos GEIH (DANE): arma un perfil y compara departamentos · Polars + JavaScript sin librerías. <a href="https://dmetrics1.github.io/informalidad-colombia/">Ver tablero</a>.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <a href="https://github.com/dmetrics1/colombia-geih-shiny-app"><b><font color="#2563EB">colombia-geih-shiny-app</font></b></a>
     </td>
     <td valign="top">
